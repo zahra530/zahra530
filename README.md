@@ -31,7 +31,7 @@ I like problems with a physical or numerical answer: a signal that has to be fil
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| **EMG-controlled robotic arm** | Two forearm EMG channels are sampled, filtered and turned into threshold decisions that drive a five-servo hand through four gestures | Python, Raspberry Pi 4B, MCP3008, PCB design and soldering |
+| **[EMG-controlled robotic arm](https://github.com/zahra530/emg-robotic-arm)** | Two forearm EMG channels are sampled, filtered and turned into threshold decisions that drive a five-servo hand through four gestures | Python, Raspberry Pi 4B, MCP3008, PCB design and soldering |
 | **ESP32 camera turntable** | A 360-degree motorised turntable with live camera streaming, built from scratch | Embedded C++, ESP32, Arduino framework |
 | **Obstacle-avoiding model bus** | A model school bus that detects obstacles and turns to avoid them, with the decision logic built from logic gates | Digital logic design, sensors |
 | **Nios II digital system** | A customised Nios II system built at register-transfer level, with Verilog hardware, assembly software, and testing of combinational and sequential circuits | Verilog, assembly, Altera SOPC Builder |
