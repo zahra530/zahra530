@@ -40,7 +40,7 @@ I like problems with a physical or numerical answer: a signal that has to be fil
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| **Transaction fraud detection** | Flags unusual card transactions in a large transaction dataset using an Isolation Forest alongside rule-based checks | Python, anomaly detection |
+| **[Transaction fraud detection](https://github.com/zahra530/fraud-detection-isolation-forest)** | Flags unusual card transactions in a large transaction dataset: an Isolation Forest for the unlabelled case, and a supervised model that catches 122 of 148 frauds at the same alert budget | Python, anomaly detection, gradient boosting |
 | **Financial risk data pipeline** | Ingests loan data into a queryable warehouse and computes default rates and Value at Risk | AWS S3, AWS Glue, Athena, SQL |
 | **Dispatch data warehouse** | Star-schema warehouse over 2M+ dispatch records, with validation checks that catch bad loads | PostgreSQL, SQL |
 | **Cloud deployment coursework** | Coursework in cloud deployment, covering Docker, Kubernetes, and GitLab CI/CD pipelines with ArgoCD | Docker, Kubernetes, GitLab CI/CD, ArgoCD |
