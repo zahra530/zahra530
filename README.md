@@ -32,7 +32,7 @@ I like problems with a physical or numerical answer: a signal that has to be fil
 | Project | What it does | Built with |
 | --- | --- | --- |
 | **[EMG-controlled robotic arm](https://github.com/zahra530/emg-robotic-arm)** | Two forearm EMG channels are sampled, filtered and turned into threshold decisions that drive a five-servo hand through four gestures | Python, Raspberry Pi 4B, MCP3008, PCB design and soldering |
-| **[ESP32 camera turntable](https://github.com/zahra530/esp32-camera-turntable)** | A 360-degree motorised turntable with live camera streaming, built from scratch | Embedded C++, ESP32, Arduino framework |
+| **[ESP32 camera turntable](https://github.com/zahra530/esp32-camera-turntable)** | A motorised turntable that steps a camera around a subject and triggers a shot at each angle, so one revolution gives the frames for a 360-degree panorama | Embedded C++, ESP32, Arduino framework |
 | **[Obstacle-avoiding model bus](https://github.com/zahra530/logic-gate-bus)** | A model school bus that detects obstacles and turns to avoid them, with the decision logic built from logic gates | Digital logic design, sensors |
 | **[Nios II button peripheral](https://github.com/zahra530/nios2-button-peripheral)** | A Nios II button peripheral at register-transfer level: a two-flop synchroniser for metastability, a debouncer and an edge detector behind an Avalon-MM interface, with a cycle-level model | Verilog, assembly, Altera SOPC Builder |
 
