@@ -3,6 +3,8 @@ Zehra Fatima
  
 Computer Science & Electronic Engineering graduate (BEng Hons, 2:1, University of Liverpool) 
 I build things that sense, decide and report: embedded systems in C and Python, and data pipelines in SQL.
+
+**All eight projects are public: [browse the repositories](https://github.com/zahra530?tab=repositories).**
  
 
  
